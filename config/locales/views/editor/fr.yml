@@ -1,0 +1,35 @@
+---
+fr:
+  views:
+    editor:
+      meta:
+        title: Éditer la publication
+      heading:
+        new: Nouvelle publication
+      create: Créer une publication
+      close:
+        icon: Fermer
+        title: Fermer l'éditeur
+      cover_image:
+        add: Ajouter une image de couverture
+        change: Changer
+      cover_video_link:
+        add: Lien de vidéo de couverture
+        change: Changer le lien de vidéo
+      edit: Éditer
+      modes: Voir les modes de publication
+      new_title: Nouveau titre de publication ici...
+      preview: Aperçu
+      ai_helper:
+        sidecar_title: "Assistant %{community_name}"
+        title: "Assistant %{community_name}"
+        greeting: "Bonjour ! Je suis votre assistant de rédaction. Je connais les consignes de l’éditeur %{community_name}. Besoin d’aide avec le markdown, les intégrations, la mise en forme, ou de conseils sur les règles et les attentes de la communauté ?"
+      video:
+        progress:
+          heading: "⏳ Transcodage Vidéo en Cours ⏳"
+          notice_1: Vous recevrez un e-mail lorsque ce processus sera terminé.
+          notice_2: Ceci est un article non publié ordinaire. Ajoutez le titre/les balises/le corps/etc, puis marquez comme publié une fois le traitement de la vidéo terminé.
+        submit_image:
+          button: Soumettre le changement
+          text: "Prévisualiser l'URL de l'image: "
+          placeholder: Nouvelle URL de miniature

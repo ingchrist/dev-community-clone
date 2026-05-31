@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "buildCommand": "node esbuild.config.mjs",
+  "outputDirectory": "app/assets/builds",
+  "installCommand": "npm install",
+  "framework": null,
+  "env": {
+    "NODE_ENV": "production"
+  },
+  "build": {
+    "env": {
+      "NODE_ENV": "production"
+    }
+  },
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    }
+  ],
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
